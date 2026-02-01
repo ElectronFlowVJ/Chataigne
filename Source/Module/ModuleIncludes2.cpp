@@ -26,9 +26,11 @@
 #include "modules/common/commands/osc/OSCCommand.cpp"
 #include "modules/common/commands/osc/CustomOSCCommand.cpp"
 
+#ifdef USE_GPIO
 #include "modules/gpio/GPIOModule.cpp"
 
 #include "modules/gpio/commands/GPIOCommands.cpp"
+#endif
 #include "modules/http/HTTPModule.cpp"
 #include "modules/http/commands/HTTPCommand.cpp"
 #include "modules/midi/MIDIClock.cpp"

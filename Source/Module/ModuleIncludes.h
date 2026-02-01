@@ -115,8 +115,10 @@
 #include "modules/generic/commands/GenericScriptCommand.h"
 #include "modules/generic/commands/ChataigneDashboardCommand.h"
 
+#ifdef USE_GPIO
 #include "modules/gpio/GPIOModule.h"
 #include "modules/gpio/commands/GPIOCommands.h"
+#endif
 
 #include "modules/http/HTTPModule.h"
 #include "modules/http/commands/HTTPCommand.h"

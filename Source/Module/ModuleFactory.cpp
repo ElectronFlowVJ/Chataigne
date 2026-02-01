@@ -30,7 +30,7 @@ ModuleFactory::ModuleFactory() {
 
 #if BLE_SUPPORT
 	defs.add(new ModuleDefinition("Protocol", "Bluetooth LE", &BLEModule::create));
-#endif
+	#endif
 
 	defs.add(new ModuleDefinition("Hardware", "Sound Card", &AudioModule::create));
 
@@ -43,7 +43,9 @@ ModuleFactory::ModuleFactory() {
 	//defs.add(new ModuleDefinition("Hardware", "Joystick", &JoystickModule::create));
 	defs.add(new ModuleDefinition("Hardware", "Stream Deck", &StreamDeckModule::create));
 	defs.add(new ModuleDefinition("Hardware", "Loupedeck", &LoupedeckModule::create));
+	#ifdef USE_GPIO
 	defs.add(new ModuleDefinition("Hardware", "GPIO", &GPIOModule::create));
+	#endif
 
 
 	defs.add(new ModuleDefinition("Software", "DLight", &DLightModule::create));
